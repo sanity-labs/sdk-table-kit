@@ -23,6 +23,12 @@ importers:
       '@sanity-labs/sdk-tasks':
         specifier: ^1.0.0
         version: 1.0.0(@sanity/sdk-react@2.8.0(@types/react@19.2.14)(react-dom@19.2.5(react@19.2.5))(react@19.2.5))(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
+      '@sanity/icons':
+        specifier: ^3.0.0
+        version: 3.7.4(react@19.2.5)
+      '@sanity/ui':
+        specifier: ^3.0.0
+        version: 3.1.14(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.5(react@19.2.5))(react-is@19.2.5)(react@19.2.5)(styled-components@6.4.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5))
       lodash-es:
         specifier: ^4.17.23
         version: 4.18.1
@@ -42,9 +48,6 @@ importers:
       '@changesets/cli':
         specifier: ^2.30.0
         version: 2.30.0(@types/node@24.12.2)
-      '@sanity/icons':
-        specifier: ^3.7.4
-        version: 3.7.4(react@19.2.5)
       '@sanity/sdk':
         specifier: ^2.8.0
         version: 2.8.0(@types/react@19.2.14)(react@19.2.5)
@@ -54,9 +57,6 @@ importers:
       '@sanity/types':
         specifier: ^5.18.0
         version: 5.20.0(@types/react@19.2.14)
-      '@sanity/ui':
-        specifier: ^3.1.11
-        version: 3.1.14(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.5(react@19.2.5))(react-is@19.2.5)(react@19.2.5)(styled-components@6.4.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5))
       '@testing-library/jest-dom':
         specifier: ^6.9.1
         version: 6.9.1
